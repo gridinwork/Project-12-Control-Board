@@ -158,7 +158,7 @@ _pl = json.load(open(_pf, encoding="utf-8")) if os.path.exists(_pf) else {}
 for _i, _p in enumerate(PARTS):
     _p["pcb"] = tuple(_pl[_p["ref"]]) + (1,) if _p["ref"] in _pl else (10 + (_i % 14) * 14, -20 - (_i // 14) * 14, 0, 1)
 
-BOARD = dict(name="Omelette_01_CTRL", title="OmelettePro - controller", layers=2, size_mm=(160, 36), slots=[(31.8, 20.5, 39.0, 27.5)], holes=[(x, y, 3.2) for x, y in ((4, 4), (4, 32), (50, 32), (90, 32), (156, 32), (156, 4))], parts=PARTS,
+BOARD = dict(name="Omelette_01_CTRL", title="OmelettePro - controller", layers=2, size_mm=(160, 36), slots=[(31.8, 20.5, 38.0, 27.5)], holes=[(x, y, 3.2) for x, y in ((4, 4), (4, 32), (50, 32), (90, 32), (156, 32), (156, 4))], parts=PARTS,
              power_nets=[VB, V5, V33, "VBAT_IN"], gnd_nets=[G], pours=[], dnp=[RNF, "RT1", "RT2", "RT3"], sch_page_w=7000, sch_block_w=1650)
 
 if __name__ == "__main__":
