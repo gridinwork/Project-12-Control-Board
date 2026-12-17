@@ -1,5 +1,8 @@
-# Project 12 — Control Board
-PCB for project No. 12. / Печатная плата для проекта № 12: плата контроллера управления.
+# Control Board Aura
+
+![Control Board Aura, top view, 3D](images/top_3d.png)
+
+Control board PCB. / Печатная плата контроллера управления.
 
 | | |
 |---|---|
@@ -40,7 +43,8 @@ PCB for project No. 12. / Печатная плата для проекта № 
 | [images/connectors.png](images/connectors.png) | подписи разъёмов |
 | [images/block_diagram.png](images/block_diagram.png) | структурная схема |
 | [images/board_size.png](images/board_size.png) | размеры |
-| [images/top.png](images/top.png) | вид сверху |
+| [images/top_3d.png](images/top_3d.png) | вид сверху, 3D с деталями |
+| [images/top.png](images/top.png) | вид сверху без деталей |
 | [images/bottom.png](images/bottom.png) | вид снизу |
 | [3d/P12_CTRL_v5.step](3d/P12_CTRL_v5.step) | 3D-модель платы |
 | [previous_reviews/board_log.md](previous_reviews/board_log.md) | журнал платы и открытые замечания: открыть в конце |
